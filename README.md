@@ -1,16 +1,181 @@
-## Hi there 👋
 
-<!--
-**Sudharshan275/Sudharshan275** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+# 👋 Hi, I'm Sudharshan J
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Data Engineer | Generative AI Enthusiast | Data Analytics
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=EF4444&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Exploring+Generative+AI+and+LLMs;Building+Machine+Learning+Projects;Learning+RAG+and+LangChain;Turning+Ideas+Into+Technology" />
+
+<p>
+<a href="https://github.com/Sudharshan275">
+<img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
+</a>
+</p>
+
+</div>
+
+---
+
+## 👨‍💻 About Me
+
+Hello! I'm **Sudharshan J**, an Information Science and Engineering student at Presidency University, Bengaluru.
+
+I'm passionate about Artificial Intelligence, Machine Learning, Generative AI and Data Analytics.
+
+- 🎓 B.Tech Information Science and Engineering (2023–2027).
+- 🤖 Exploring Generative AI and Large Language Models.
+- 🧠 Learning RAG, LangChain and Prompt Engineering.
+- 🔬 Working on Computer Vision and Machine Learning projects.
+- 📊 Interested in Data Analytics and Data Engineering.
+- 💻 Practicing Python, Java, SQL and Data Structures.
+- 🎯 Aspiring AI/ML Engineer and Data Analyst.
+
+---
+
+## 🛠️ Technical Skills
+
+### 💻 Programming Languages
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,java,js,html,css" />
+</p>
+
+### 🤖 Artificial Intelligence & Machine Learning
+
+- Machine Learning
+- Deep Learning
+- Computer Vision
+- YOLO11
+- OpenCV
+- PyTorch
+- Scikit-learn
+- EasyOCR
+- Tesseract OCR
+
+### 🧠 Generative AI & LLM Technologies
+
+- Generative AI (GenAI)
+- Large Language Models (LLMs)
+- Retrieval-Augmented Generation (RAG)
+- LangChain
+- Prompt Engineering
+- Generative Adversarial Networks (GANs)
+- Variational Autoencoders (VAEs)
+
+### 📊 Data Analytics & Data Science
+
+- SQL
+- MySQL
+- Pandas
+- NumPy
+- Microsoft Excel
+- Power BI
+
+### 🔧 Developer Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,anaconda" />
+</p>
+
+---
+
+
+## 🚀 Featured Projects
+
+### 🌳 1. Tree Enumeration Using Image Analytics
+
+**Technologies:** Python, YOLO11, Computer Vision
+
+- AI-based tree detection and enumeration.
+- Uses deep learning and object detection.
+- Designed for forest land diversion analysis.
+
+🔗 [GitHub Repository](https://github.com/Sudharshan275/tree-enumeration-project)
+
+---
+
+### 🚘 2. Automatic Number Plate Recognition
+
+**Technologies:** Python, YOLO, OpenCV, EasyOCR
+
+- Vehicle number plate detection.
+- YOLO-based object detection.
+- OCR-based number plate text extraction.
+- Image processing and recognition.
+
+🔗 [GitHub Repository](https://github.com/Sudharshan275/Automatic-Number-Plate-Recognition)
+
+---
+
+### 🆘 3. SOS Emergency Assistance System
+
+**Technologies:** Python, Flask, React, Twilio, Leaflet
+
+- Emergency assistance application.
+- Location-based emergency assistance.
+- Emergency notification functionality.
+- Map-based location visualization.
+
+🔗 [GitHub Repository](https://github.com/Sudharshan275/Emergency-SOS-System)
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Sudharshan275&show_icons=true&theme=tokyonight&hide_border=true" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sudharshan275&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=Sudharshan275&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 🐍 My GitHub Contribution Journey
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" />
+
+</div>
+
+---
+
+## 📚 Currently Exploring
+
+- Generative AI Applications
+- Retrieval-Augmented Generation
+- LangChain and LLM Integration
+- Deep Learning Architectures
+- Machine Learning Algorithms
+- Data Analytics and Visualization
+
+---
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+<a href="https://github.com/Sudharshan275">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<!-- Add your LinkedIn and LeetCode links here -->
+
+</div>
+
+---
+
+<div align="center">
+
+### 💡 "Building Intelligence, One Project at a Time."
+
+⭐ Thanks for visiting my GitHub profile!
+
+</div>
