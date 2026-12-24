@@ -230,39 +230,29 @@ Emergency alert system designed to share alerts and location information.
 
 ---
 
-## 🤝 Let's Connect
 
-<div align="center">
+<!-- =============== LET'S CONNECT =============== -->
 
-<a href="https://github.com/Sudharshan275">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-
-<!-- =============== CONNECT WITH ME =============== -->
-
-
-<h2 align="center">🤝 Connect With Me</h2>
+<h2 align="center">🤝 Let's Connect</h2>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/jsudharshan/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  <a href="https://github.com/Sudharshan275">
+    <img src="https://skillicons.dev/icons?i=github" width="48" height="48" alt="GitHub"/>
   </a>
-  &nbsp;
+  &nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/jsudharshan/">
+    <img src="https://skillicons.dev/icons?i=linkedin" width="48" height="48" alt="LinkedIn"/>
+  </a>
+  &nbsp;&nbsp;
   <a href="mailto:jsudharshan68@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+    <img src="https://cdn.simpleicons.org/gmail/EA4335" width="48" height="48" alt="Gmail"/>
   </a>
 </p>
 
+<hr/>
 
-</div>
+<h3 align="center">💡 "Building Intelligence, One Project at a Time."</h3>
 
----
-
-<div align="center">
-
-### 💡 "Building Intelligence, One Project at a Time."
-
-⭐ Thanks for visiting my GitHub profile!
-
-</div>
+<p align="center">
+  ⭐ Thanks for visiting my GitHub profile!
+</p>
