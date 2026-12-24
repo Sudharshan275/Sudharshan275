@@ -1,21 +1,34 @@
+
+<!-- =============== PROFILE HEADER =============== -->
+
 <p align="center">
-  <img src="ai-intro.gif" width="400" alt="AI intro animation" />
-</p>
-<div align="center">
-
-# 👋 Hi, I'm Sudharshan J
-
-### Data Engineer | Generative AI Enthusiast | Data Analytics
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=EF4444&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Exploring+Generative+AI+and+LLMs;Building+Machine+Learning+Projects;Learning+RAG+and+LangChain;Turning+Ideas+Into+Technology" />
-
-<p>
-<a href="https://github.com/Sudharshan275">
-<img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
-</a>
+  <img
+    src="https://raw.githubusercontent.com/Sudharshan275/Sudharshan275/main/ai-intro.gif"
+    alt="Sudharshan J - AI and Data Engineering"
+    width="100%"
+  />
 </p>
 
-</div>
+<h3 align="center">
+  Data Engineer | Generative AI Enthusiast | Data Analytics
+</h3>
+
+<p align="center">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2800&pause=1000&color=8B5CF6&center=true&vCenter=true&width=700&lines=Building+Intelligent+Solutions;Exploring+Generative+AI+%26+LLMs;Turning+Data+into+Insights;Developing+Data-Driven+Applications"
+    alt="Animated typing text"
+  />
+</p>
+
+<p align="center">
+  <a href="https://github.com/Sudharshan275">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=Sudharshan275&style=for-the-badge&color=8b5cf6&label=PROFILE+VIEWS" />
+</p>
+
+---
+
 
 ---
 
