@@ -187,7 +187,7 @@ I'm passionate about Artificial Intelligence, Machine Learning, Generative AI an
 <h2 align="center">🤝 Connect With Me</h2>
 
 <p align="center">
-  <a href="www.linkedin.com/in/jsudharshan" target="_blank">
+  <a href="[www.linkedin.com/in/jsudharshan](https://www.linkedin.com/in/jsudharshan)" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="mailto:jsudharshan68@gmail.com">
