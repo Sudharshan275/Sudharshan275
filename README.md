@@ -96,45 +96,93 @@ I'm passionate about Artificial Intelligence, Machine Learning, Generative AI an
 ---
 
 
-## 🚀 Featured Projects
 
-### 🌳 1. Tree Enumeration Using Image Analytics
 
-**Technologies:** Python, YOLO11, Computer Vision
 
-- AI-based tree detection and enumeration.
-- Uses deep learning and object detection.
-- Designed for forest land diversion analysis.
 
-🔗 [GitHub Repository](https://github.com/Sudharshan275/tree-enumeration-project)
+<h2 align="center">🚀 Featured Projects</h2>
 
----
+<p align="center">
+  <i>Building intelligent solutions through AI, computer vision and software.</i>
+</p>
 
-### 🚘 2. Automatic Number Plate Recognition
+<table>
+<tr>
 
-**Technologies:** Python, YOLO, OpenCV, EasyOCR
+<td width="33%" valign="top" align="center">
 
-- Vehicle number plate detection.
-- YOLO-based object detection.
-- OCR-based number plate text extraction.
-- Image processing and recognition.
+<h3>🌳 Tree Enumeration</h3>
 
-🔗 [GitHub Repository](https://github.com/Sudharshan275/Automatic-Number-Plate-Recognition)
+<strong>AI Forest Analytics</strong>
 
----
+<p>
+YOLO-based tree detection and enumeration for forest land diversion analysis.
+</p>
 
-### 🆘 3. SOS Emergency Assistance System
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/YOLO11-8B5CF6?style=flat-square"/>
+<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square"/>
+</p>
 
-**Technologies:** Python, Flask, React, Twilio, Leaflet
+<a href="https://github.com/Sudharshan275/tree-enumeration-project">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-8B5CF6?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-- Emergency assistance application.
-- Location-based emergency assistance.
-- Emergency notification functionality.
-- Map-based location visualization.
+</td>
 
-🔗 [GitHub Repository](https://github.com/Sudharshan275/Emergency-SOS-System)
+<td width="33%" valign="top" align="center">
 
----
+<h3>🚘 ANPR</h3>
+
+<strong>Number Plate Recognition</strong>
+
+<p>
+Vehicle number plate detection and registration text extraction using OCR.
+</p>
+
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/YOLO-8B5CF6?style=flat-square"/>
+<img src="https://img.shields.io/badge/EasyOCR-2563EB?style=flat-square"/>
+</p>
+
+<a href="https://github.com/Sudharshan275/Automatic-Number-Plate-Recognition">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-8B5CF6?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+
+<td width="33%" valign="top" align="center">
+
+<h3>🆘 Emergency SOS</h3>
+
+<strong>Location-Based Assistance</strong>
+
+<p>
+Emergency alert system designed to share alerts and location information.
+</p>
+
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Twilio-F22F46?style=flat-square&logo=twilio&logoColor=white"/>
+<img src="https://img.shields.io/badge/Leaflet-199900?style=flat-square"/>
+</p>
+
+<a href="https://github.com/Sudharshan275/Emergency-SOS-System">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-8B5CF6?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+
+</tr>
+</table>
+
+<p align="center">
+  <i>More innovative projects coming soon.</i> ✨
+</p>
+
+
 
 ## 📊 GitHub Analytics
 
