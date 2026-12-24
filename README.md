@@ -100,6 +100,9 @@ I'm passionate about Artificial Intelligence, Machine Learning, Generative AI an
 
 
 
+
+
+
 <h2 align="center">🚀 Featured Projects</h2>
 
 <p align="center">
@@ -109,10 +112,10 @@ I'm passionate about Artificial Intelligence, Machine Learning, Generative AI an
 <table>
 <tr>
 
+<!-- TREE ENUMERATION -->
 <td width="33%" valign="top" align="center">
 
 <h3>🌳 Tree Enumeration</h3>
-
 <strong>AI Forest Analytics</strong>
 
 <p>
@@ -120,21 +123,22 @@ YOLO-based tree detection and enumeration for forest land diversion analysis.
 </p>
 
 <p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/YOLO11-8B5CF6?style=flat-square"/>
-<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square"/>
+<img src="https://skillicons.dev/icons?i=python,opencv" height="42" alt="Python and OpenCV"/>
+<img src="https://img.shields.io/badge/YOLO11-8B5CF6?style=flat-square" alt="YOLO11"/>
 </p>
 
+<p>
 <a href="https://github.com/Sudharshan275/tree-enumeration-project">
-<img src="https://img.shields.io/badge/VIEW_PROJECT-8B5CF6?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/VIEW_PROJECT-000000?style=for-the-badge&logo=github&logoColor=white" alt="View Tree Enumeration"/>
 </a>
+</p>
 
 </td>
 
+<!-- ANPR -->
 <td width="33%" valign="top" align="center">
 
 <h3>🚘 ANPR</h3>
-
 <strong>Number Plate Recognition</strong>
 
 <p>
@@ -142,21 +146,23 @@ Vehicle number plate detection and registration text extraction using OCR.
 </p>
 
 <p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/YOLO-8B5CF6?style=flat-square"/>
-<img src="https://img.shields.io/badge/EasyOCR-2563EB?style=flat-square"/>
+<img src="https://skillicons.dev/icons?i=python,opencv" height="42" alt="Python and OpenCV"/>
+<img src="https://img.shields.io/badge/YOLO-8B5CF6?style=flat-square" alt="YOLO"/>
+<img src="https://img.shields.io/badge/EasyOCR-2563EB?style=flat-square" alt="EasyOCR"/>
 </p>
 
+<p>
 <a href="https://github.com/Sudharshan275/Automatic-Number-Plate-Recognition">
-<img src="https://img.shields.io/badge/VIEW_PROJECT-8B5CF6?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/VIEW_PROJECT-000000?style=for-the-badge&logo=github&logoColor=white" alt="View ANPR"/>
 </a>
+</p>
 
 </td>
 
+<!-- EMERGENCY SOS -->
 <td width="33%" valign="top" align="center">
 
 <h3>🆘 Emergency SOS</h3>
-
 <strong>Location-Based Assistance</strong>
 
 <p>
@@ -164,14 +170,16 @@ Emergency alert system designed to share alerts and location information.
 </p>
 
 <p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Twilio-F22F46?style=flat-square&logo=twilio&logoColor=white"/>
-<img src="https://img.shields.io/badge/Leaflet-199900?style=flat-square"/>
+<img src="https://skillicons.dev/icons?i=python" height="42" alt="Python"/>
+<img src="https://img.shields.io/badge/Twilio-F22F46?style=flat-square&logo=twilio&logoColor=white" height="25" alt="Twilio"/>
+<img src="https://cdn.simpleicons.org/leaflet/199900" height="42" alt="Leaflet"/>
 </p>
 
+<p>
 <a href="https://github.com/Sudharshan275/Emergency-SOS-System">
-<img src="https://img.shields.io/badge/VIEW_PROJECT-8B5CF6?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/VIEW_PROJECT-000000?style=for-the-badge&logo=github&logoColor=white" alt="View Emergency SOS"/>
 </a>
+</p>
 
 </td>
 
@@ -181,6 +189,7 @@ Emergency alert system designed to share alerts and location information.
 <p align="center">
   <i>More innovative projects coming soon.</i> ✨
 </p>
+
 
 
 
