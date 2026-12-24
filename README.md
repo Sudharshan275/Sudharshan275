@@ -1,4 +1,6 @@
-
+<p align="center">
+  <img src="ai-intro.gif" width="400" alt="AI intro animation" />
+</p>
 <div align="center">
 
 # 👋 Hi, I'm Sudharshan J
