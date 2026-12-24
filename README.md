@@ -184,12 +184,14 @@ I'm passionate about Artificial Intelligence, Machine Learning, Generative AI an
 
 <!-- =============== CONNECT WITH ME =============== -->
 
+
 <h2 align="center">🤝 Connect With Me</h2>
 
 <p align="center">
-  <a href="[www.linkedin.com/in/jsudharshan](https://www.linkedin.com/in/jsudharshan)" target="_blank">
+  <a href="https://www.linkedin.com/in/jsudharshan/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
+  &nbsp;
   <a href="mailto:jsudharshan68@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
   </a>
